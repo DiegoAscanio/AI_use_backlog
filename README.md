@@ -159,46 +159,47 @@ Registre cada decisão que muda o rumo do projeto. É o que mostra, a qualquer b
 
 Preencha no dia em que usar. Na hora de entregar, a declaração está pronta (atende ao que pede a Portaria CNPq nº 3.004/2026: ferramenta e versão, etapa, finalidade e verificação).
 
-+------------+----------------+----------------+--------------+----------------+
-| Data       | Ferramenta e   | Etapa          | Finalidade   | Como conferi   |
-|            | versão         |                |              |                |
-+============+================+================+==============+================+
-| 2026-11-30 | Gemini Neon 4  | Metodologia    | Suporte      | Li, corrigi    |
-|            |                |                | na           | e integrei     |
-|            |                |                | elaboração   | o código       |
-|            |                |                | de funções   | gerado no      |
-|            |                |                | para         | corpo do       |
-|            |                |                | _scores_     | meu arquivo    |
-|            |                |                | e conflitos  | da heurística  |
-|            |                |                | de produtos  | fix and        |
-|            |                |                | para fixação | optimize       |
-|            |                |                | / liberação  | em julia       |
-|            |                |                | na etapa de  |                |
-|            |                |                | Fix and      |                |
-|            |                |                | Optimize     |                |
-|            |                |                |              |                |
-+------------+----------------+----------------+--------------+----------------+
-| 2026-12-19 | Gemini Auto    | Resultados     | Suporte      | Solicitei      |
-|            |                | de Experimen   | na elabora   | ao modelo      |
-|            |                | tos.           | ção de       | que gerasse    |
-|            |                |                | tabelas      | um script      |
-|            |                |                | comparativas | python /       |
-|            |                |                | em Latex     | pandas         |
-|            |                |                |              | para processar |
-|            |                |                |              | os resultados  |
-|            |                |                |              | em json        |
-|            |                |                |              | e conferi      |
-|            |                |                |              | que a formata  |
-|            |                |                |              | ção final dos  |
-|            |                |                |              | dados permane  |
-|            |                |                |              | ceu preserva   |
-|            |                |                |              | da.            |
-|            |                |                |              |                |
-|            |                |                |              | Técnica de     |
-|            |                |                |              | auditoria      |
-|            |                |                |              | de lógica.     |
-|            |                |                |              |                |
-+------------+----------------+----------------+--------------+----------------+
++------------+----------------+-----------------+--------------+----------------+
+| Data       | Ferramenta e   | Etapa           | Finalidade   | Como conferi   |
+|            | versão         |                 |              |                |
++============+================+=================+==============+================+
+| 2026-11-30 | Gemini Neon 4  | Metodologia     | Suporte      | Li, corrigi    |
+|            |                |                 | na           | e integrei     |
+|            |                |                 | elaboração   | o código       |
+|            |                |                 | de funções   | gerado no      |
+|            |                |                 | para         | corpo do       |
+|            |                |                 | _scores_     | meu arquivo    |
+|            |                |                 | e conflitos  | da heurística  |
+|            |                |                 | de produtos  | fix and        |
+|            |                |                 | para fixação | optimize       |
+|            |                |                 | / liberação  | em julia       |
+|            |                |                 | na etapa de  |                |
+|            |                |                 | Fix and      |                |
+|            |                |                 | Optimize     |                |
+|            |                |                 |              |                |
++------------+----------------+-----------------+--------------+----------------+
+| 2026-12-19 | Gemini Auto    | Resultados      | Suporte      | Solicitei      |
+|            |                | de Experimentos | na elabora   | ao modelo      |
+|            |                |                 | ção de       | que gerasse    |
+|            |                |                 | tabelas      | um script      |
+|            |                |                 | comparativas | python /       |
+|            |                |                 | em Latex     | pandas         |
+|            |                |                 |              | para processar |
+|            |                |                 |              | os resultados  |
+|            |                |                 |              | em json        |
+|            |                |                 |              | e conferi      |
+|            |                |                 |              | que a          |
+|            |                |                 |              | formatação     |
+|            |                |                 |              | final dos      |
+|            |                |                 |              | dados          |
+|            |                |                 |              | permaneceu     |
+|            |                |                 |              | preservada.    |
+|            |                |                 |              |                |
+|            |                |                 |              | Técnica de     |
+|            |                |                 |              | auditoria      |
+|            |                |                 |              | de lógica.     |
+|            |                |                 |              |                |
++------------+----------------+-----------------+--------------+----------------+
 
 **Declaração (modelo):**
 
