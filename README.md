@@ -178,7 +178,7 @@ Preencha no dia em que usar. Na hora de entregar, a declaração está pronta (a
 |            |                |                 | Optimize     |                |
 |            |                |                 |              |                |
 +------------+----------------+-----------------+--------------+----------------+
-| 2026-12-19 | Gemini Auto    | Resultados      | Suporte      | Solicitei      |
+| 2026-12-20 | Gemini Auto    | Resultados      | Suporte      | Solicitei      |
 |            |                | de Experimentos | na elabora   | ao modelo      |
 |            |                |                 | ção de       | que gerasse    |
 |            |                |                 | tabelas      | um script      |
